@@ -1,0 +1,4 @@
+com/taskmanager/model/Task.class
+com/taskmanager/service/TaskManager.class
+com/taskmanager/model/Priority.class
+com/taskmanager/App.class
